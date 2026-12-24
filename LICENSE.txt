@@ -1,0 +1,17 @@
+GitHub Assistant — End User License Agreement (EULA)
+Copyright (c) 2026 Eng. Ahmed Mohamed (Rizk Systems). All rights reserved.
+
+1. GRANT OF LICENSE:
+   This software ("GitHub Assistant") is licensed, not sold. You are granted a
+   non-exclusive, non-transferable license to install and use the compiled
+   application on Windows systems under a 15-day free trial or an active
+   annual/enterprise license key.
+
+2. RESTRICTIONS:
+   You may NOT reverse engineer, decompile, disassemble, modify, or redistribute
+   the binary components without prior written permission from the author.
+
+3. PRIVACY & SECURITY:
+   All GitHub Personal Access Tokens and Gemini API Keys are encrypted locally
+   on your device and are never transmitted to any third-party servers other
+   than the official GitHub and Google Gemini APIs.
